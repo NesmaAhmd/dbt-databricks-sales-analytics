@@ -62,8 +62,7 @@ Automated tests run on every build:
    ```
 
 ## Lineage
-Add a screenshot of the dbt docs lineage graph here.
-
+![Lineage graph](docs/lineage.png)
 ## Next Steps
 - Add a dashboard on top of the marts
 - Add a model on the effect of delivery time on customer rating
