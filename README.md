@@ -63,6 +63,13 @@ Automated tests run on every build:
 
 ## Lineage
 ![Lineage graph](docs/lineage.png)
+## Key Finding
+Delivery speed has almost no effect on customer rating in this dataset.
+Average ratings were 2.95 (1-3 days), 3.03 (4-7 days), and 2.94 (8+ days).
+The gap is under 0.1 points, so faster delivery alone is unlikely to
+improve customer satisfaction. Other factors, such as product category
+or price, should be checked next.
+
 ## Next Steps
+- Check if rating differs by product category or price
 - Add a dashboard on top of the marts
-- Add a model on the effect of delivery time on customer rating
