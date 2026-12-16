@@ -1,0 +1,51 @@
+version: 2
+
+models:
+  - name: sales_by_category
+    description: "Sales performance by product category. One row per category."
+    columns:
+      - name: product_category
+        description: "Product category."
+        tests: [unique, not_null]
+      - name: total_orders
+        description: "Number of orders in the category."
+      - name: total_quantity
+        description: "Total units sold."
+      - name: total_revenue
+        description: "Total revenue."
+      - name: avg_order_value
+        description: "Average revenue per order."
+
+  - name: sales_by_month
+    description: "Monthly sales trend. One row per month."
+    columns:
+      - name: order_month
+        description: "First day of the month."
+        tests: [unique, not_null]
+      - name: total_orders
+        description: "Number of orders in the month."
+      - name: total_quantity
+        description: "Total units sold."
+      - name: total_revenue
+        description: "Total revenue."
+      - name: avg_order_value
+        description: "Average revenue per order."
+
+  - name: sales_by_region
+    description: >
+      Sales and customer experience by region. One row per region.
+      Shows revenue, delivery time, and customer rating side by side.
+    columns:
+      - name: region
+        description: "Sales region."
+        tests: [unique, not_null]
+      - name: total_orders
+        description: "Number of orders in the region."
+      - name: total_revenue
+        description: "Total revenue."
+      - name: avg_order_value
+        description: "Average revenue per order."
+      - name: avg_delivery_days
+        description: "Average days to deliver an order."
+      - name: avg_customer_rating
+        description: "Average customer rating."

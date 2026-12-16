@@ -1,0 +1,46 @@
+version: 2
+
+models:
+  - name: stg_sales
+    description: >
+      Cleaned sales orders. One row per order. Column names and data types
+      are standardized, and text fields are trimmed and set to lowercase.
+      This is the base model for all sales reports.
+    columns:
+      - name: order_id
+        description: "Unique ID of the order."
+        tests:
+          - unique
+          - not_null
+      - name: order_date
+        description: "Date the order was placed."
+        tests:
+          - not_null
+      - name: customer_id
+        description: "ID of the customer who placed the order."
+      - name: product_category
+        description: "Category of the product sold (lowercase)."
+        tests:
+          - not_null
+      - name: region
+        description: "Sales region of the order (lowercase)."
+        tests:
+          - not_null
+      - name: quantity
+        description: "Number of units ordered."
+      - name: unit_price
+        description: "Price of one unit."
+      - name: discount
+        description: "Discount applied to the order."
+      - name: payment_method
+        description: "How the customer paid (lowercase)."
+      - name: delivery_days
+        description: "Number of days it took to deliver the order."
+      - name: customer_rating
+        description: "Customer rating for the order."
+      - name: revenue
+        description: "Revenue of the order."
+        tests:
+          - not_null
+      - name: loaded_at
+        description: "Time the raw data was loaded into Databricks."
