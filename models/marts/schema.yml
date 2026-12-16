@@ -49,3 +49,14 @@ models:
         description: "Average days to deliver an order."
       - name: avg_customer_rating
         description: "Average customer rating."
+
+      - name: delivery_vs_rating
+    description: >
+      Average customer rating by delivery speed group.
+      Used to check if slower delivery leads to lower ratings.
+    columns:
+      - name: delivery_speed
+        description: "Delivery group: fast, normal, or slow."
+        tests: [unique, not_null]
+      - name: avg_customer_rating
+        description: "Average customer rating in the group."    
